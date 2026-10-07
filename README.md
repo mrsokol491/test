@@ -6,3 +6,4 @@ Local change
 New local change
 Final local change
 Smart sync local change
+Final smart sync test
