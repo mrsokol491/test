@@ -4,3 +4,4 @@
 migrate test 18:37
 Local change
 New local change
+Final local change
