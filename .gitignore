@@ -1,0 +1,9 @@
+.env
+data/
+storage/
+vendor/
+*.log
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
