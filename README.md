@@ -1,5 +1,5 @@
 # test
 > Новый проект GitProject Workspace Hub.
 
-![GitProject](https://img.shields.io/badge/GitProject-v0.1.18-green)
-![Version](https://img.shields.io/badge/v0.0.1-orange)
+![GitProject](https://container-app-v5uxl-animal.containerapps.ru/GitProject-v0.1.18-green?style=plastic)
+![Version](https://container-app-v5uxl-animal.containerapps.ru/v0.0.1-orange)
