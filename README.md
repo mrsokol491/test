@@ -39,14 +39,14 @@
 ```
 
 
-![TEST](https://badge.containerapps.ru/TEST-РУССКИЙ-#00cc00?style=for-the-badge&labelColor=rfred)
+![TEST](https://badge.containerapps.ru/TEST-РУССКИЙ-%23007700?style=for-the-badge&labelColor=rfblue)
 
 ![JS](https://badge.containerapps.ru/JS-8.3-yellow-js?style=for-the-badge)
 
 ![GitProject](https://badge.containerapps.ru/GitProject-v0.1.18-green?style=plastic)
 
 ```
-![TEST](https://badge.containerapps.ru/TEST-РУССКИЙ-#00cc00?style=for-the-badge&labelColor=rfred)
+![TEST](https://badge.containerapps.ru/TEST-РУССКИЙ-%23007700?style=for-the-badge&labelColor=rfblue)
 
 ![JS](https://badge.containerapps.ru/JS-8.3-yellow-js?style=for-the-badge)
 
