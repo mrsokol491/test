@@ -7,7 +7,9 @@
 ## Моно + лого
 ![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk)
 
-for-the-badge: ![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk?style=for-the-badge)
+for-the-badge: 
+
+![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk?style=for-the-badge)
 
 ## Стандарт
 ![Git](https://badge.containerapps.ru/Git-2.30%2B-orange)
@@ -20,7 +22,7 @@ for-the-badge: ![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL49
 ![HTML](https://badge.containerapps.ru/PHP-8.3-blue-html)
 
 ## for-the-badge
-![JS](https://badge.containerapps.ru/TEST-тест-yellow?style=for-the-badge)
+![TEST](https://badge.containerapps.ru/TEST-РУССКИЙ-lightgrey?style=for-the-badge&labelColor=rfred)
 
 ## for-the-badge + лого
 ![JS](https://badge.containerapps.ru/JS-8.3-yellow-js?style=for-the-badge)
