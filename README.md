@@ -1,16 +1,21 @@
 # test
 > Новый проект GitProject Workspace Hub.
 
-## Моно
+
 ![Version](https://badge.containerapps.ru/v0.0.1-orange)
 
-## Моно + лого
-![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk)
+```
+![Version](https://badge.containerapps.ru/v0.0.1-orange)
+```
 
-for-the-badge: 
+![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk)
 
 ![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk?style=for-the-badge)
 
+```
+![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk)
+![https://vk.com/sokol491](https://badge.containerapps.ru/SOKOL491-blue-vk?style=for-the-badge)
+```
 ## Стандарт
 ![Git](https://badge.containerapps.ru/Git-2.30%2B-orange)
 
