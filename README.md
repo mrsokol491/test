@@ -30,12 +30,12 @@
 
 ![PHP](https://badge.containerapps.ru/PHP-8.3-blue-php)
 
-![HTML](https://badge.containerapps.ru/HTML-50%2-orange-html)
+![HTML](https://badge.containerapps.ru/HTML-50%2B-orange-html)
 
 ```
 ![PHP](https://badge.containerapps.ru/PHP-8.3-blue-php)
 
-![HTML](https://badge.containerapps.ru/HTML-50%2-orange-html)
+![HTML](https://badge.containerapps.ru/HTML-50%2B-orange-html)
 ```
 
 
