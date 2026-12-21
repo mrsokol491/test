@@ -6,6 +6,6 @@
 ![Git](https://badge.containerapps.ru/Git-2.30%2B-orange)
 ![License](https://badge.containerapps.ru/License-Apache%202.0-green)
 
-![GitProject](https://badge.containerapps.ru/GitProject-v0.1.18-green?style=plastic)
+![GitProject](https://badge.containerapps.ru/GitProject-v0.1.21-green?style=plastic)
 
 **Владелец:** ![VK](https://badge.containerapps.ru/sokol491-blue-vk)
